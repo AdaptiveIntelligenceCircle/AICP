@@ -1,11 +1,74 @@
 # AICP
-Main protocol for AIC
+
+**Adaptive Intelligence Circle Protocol — experimental coordination and orchestration ideas.**
+
+> This is protocol-level exploration.  
+> It is not a claim of a finished or widely deployed coordination layer.
+
+**Status:** Early to intermediate experimental stage (November 2026)  
+**Parent project:** Adaptive Intelligence Circle
 
 <p align="center">
   <img src="assets/AIC-protocol.png" alt="AIC Logo" width="1024" length = "1024"/>
 </p>
 
-<p align="center">
+---
+
+## Purpose
+
+AICP explores how agents, components, and human-facing systems might coordinate under explicit ethical and introspective constraints.
+
+It focuses on:
+- Structured interaction patterns
+- Policy-oriented orchestration
+- Versioning and consistency concerns
+- Logging of conflicts and responses
+
+---
+
+## Current posture (November 2026)
+
+- Development continues in support of broader AIC goals.
+- No claim is made that AICP is the definitive or production coordination layer.
+- Sequencing remains subordinate to Parallel TestNet Phase 0 evidence and Ethical Kernel clarity.
+- Language about future availability of maintainers should remain principle-based rather than personal-timeline-based.
+
+----
+
+### 🧠 Philosophy
+
+> “AICP doesn’t run the system. It coordinates understanding.”
+
+> — Nguyen Duc Tri, Founder
+
+AICP doesn’t chase performance. It prioritizes **adaptability, introspection, and refactoring**.
+
+Every line of code is an expression of the philosophy: **knowledge should not be controlled, but coordinated.**
+
+---
+### 📦 Installation
+
+```bash
+git clone https://github.com/AdaptiveIntelligenceCircle/AICP.git
+cd AICP
+make
+```
+
+---
+### 🧬 License
+
+AICP is released under the **GPL-3.0** license — open but deep.
+
+See more at `[Looks like the result wasn’t safe to show. Let's switch things up and try something else!
+
+---
+
+### 🤝 Contributing
+
+AICP doesn't look for contributors. It looks for **knowledge partners**.
+
+
+<!-- <p align="center">
   <strong> Adaptive Intelligence Circle Protocol </strong><br>
   Decentralized nodes • Ethical scaling • Planetary readiness
 </p>
@@ -67,4 +130,4 @@ See more at `[Looks like the result wasn’t safe to show. Let's switch things u
 
 AICP doesn't look for contributors. It looks for **knowledge partners**.
 
----
+--- -->
